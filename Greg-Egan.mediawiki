@@ -1,20 +1,69 @@
 ==Memorandum on Greg Egan works==
 
 {|
-| Dichronauts
-| 2017
+| An Unusual Angle
+| 1983
 |
 |
 |-
-| Orthogonal Book Three: The Arrows of Time
+| Quarantine
+| 1992
+| 宇宙消失
+| 1999
+|-
+| Permutation City
+| 1994
+| 順列都市
+| 1999
+|-
+| Distress
+| 1995
+| 万物理論
+| 2004
+|-
+| Diaspora
+| 1997
+| ディアスポラ
+| 2005
+|-
+| Teranesia
+| 1999
+|
+|
+|-
+| Schild's Ladder
+| 2002
+| シルトの梯子
+| 2017
+|-
+| Incandescence
+| 2008
+| 白熱光
 | 2013
-| アロウズ・オブ・タイム
-| 2016
+|-
+| Zendegi
+| 2010
+| ゼンデギ
+| 2015
+|-
+| Orthogonal Book One: The Clockwork Rocket
+| 2011
+| クロックワーク・ロケット
+| 2015
 |-
 | Orthogonal Book Two: The Eternal Flame
 | 2013
 | エターナル・フレイム
 | 2016
 |-
+| Orthogonal Book Three: The Arrows of Time
+| 2013
+| アロウズ・オブ・タイム
+| 2017
+|-
+| Dichronauts
+| 2017
+|
+|
 |}
 
