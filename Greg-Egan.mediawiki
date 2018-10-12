@@ -1,12 +1,20 @@
 ==Memorandum on Greg Egan works==
 
 {|
-|Orange
-|Apple
+| Dichronauts
+| 2017
+|
+|
 |-
-|Bread
-|Pie
+| Orthogonal Book Three: The Arrows of Time
+| 2013
+| アロウズ・オブ・タイム
+| 2016
 |-
-|Butter
-|Ice cream 
+| Orthogonal Book Two: The Eternal Flame
+| 2013
+| エターナル・フレイム
+| 2016
+|-
 |}
+
