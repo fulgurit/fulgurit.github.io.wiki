@@ -1,7 +1,11 @@
 ==Memorandum on Greg Egan works==
 
+===Novels===
 {|
-| An Unusual Angle
+! colspan="2" | Title
+! colspan="2" | Japanese translation
+|-
+| [[An Unusual Angle]]
 | 1983
 |
 |
@@ -26,7 +30,7 @@
 | ディアスポラ
 | 2005
 |-
-| Teranesia
+| [[Teranesia]]
 | 1999
 |
 |
@@ -61,9 +65,15 @@
 | アロウズ・オブ・タイム
 | 2017
 |-
-| Dichronauts
+| [[Dichronauts]]
 | 2017
 |
 |
 |}
 
+===Stories===
+{|
+! colspan="2" | Title
+! colspan="2" | Japanese translation
+|-
+|}
