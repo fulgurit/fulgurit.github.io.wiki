@@ -85,113 +85,113 @@
 |-
 | Mind Vampires || || 
 |-
-| Neighbourhood Watch  || || 
+| Neighbourhood Watch  || 自警団 || 『TAP』
 |-
-| Scatter My Ashes  || || 
+| Scatter My Ashes  || 散骨 || 『TAP』
 |-
-| The Cutie  || || 
+| The Cutie  || キューティ || 『祈りの海』
 |-
-| Beyond the Whistle Test  || || 
+| Beyond the Whistle Test  || 新・口笛テスト || 『TAP』
 |-
-| The Caress  || || 
+| The Caress  || 愛撫 || 『しあわせの理由』
 |-
-| Eugene  || || 
+| Eugene  || ユージーン || 『TAP』
 |-
-| Learning to Be Me  || || 
+| Learning to Be Me  || ぼくになることを || 『祈りの海』
 |-
-| The Safe-Deposit Box  || || 
+| The Safe-Deposit Box  || 貸金庫 || 『祈りの海』
 |-
-| The Extra  || || 
+| The Extra  || エキストラ || 『プランク・ダイヴ』
 |-
-| Axiomatic  || || 
+| Axiomatic  || 行動原理 || 『ひとりっ子』
 |-
-| The Moral Virologist  || || 
+| The Moral Virologist  || 道徳的ウイルス学者 || 『しあわせの理由』
 |-
 | The Vat || || 
 |-
-| Blood Sisters  || || 
+| Blood Sisters  || 知をわけた姉妹 || 『ハッカー／13の事件』<br/>『しあわせの理由』
 |-
 | In Numbers || || 
 |-
-| The Moat  || || 
+| The Moat  || 要塞 || 『TAP』
 |-
-| The Infinite Assassin  || || 
+| The Infinite Assassin  || 無限の暗殺者 || 『祈りの海』
 |-
-| The Demon's Passage  || || 
+| The Demon's Passage  || 悪魔の移住 || 『TAP』
 |-
-| Appropriate Love  || || 
+| Appropriate Love  || 適切な愛 || 『しあわせの理由』
 |-
-| Fidelity  || || 
+| Fidelity  || 真心 || 『ひとりっ子』
 |-
-| Into Darkness  || || 
+| Into Darkness  || 闇の中へ || 『しあわせの理由』
 |-
-| The Hundred Light-Year Diary  || || 
+| The Hundred Light-Year Diary  || 百光年ダイアリー || 『祈りの海』
 |-
-| Before || || 
+| Before || 対称 || 
 |-
-| Dust  || || 
+| Dust  || - || →『順列都市』
 |-
-| Unstable Orbits in the Space of Lies  || || 
+| Unstable Orbits in the Space of Lies  || 放浪者の軌道 || 『祈りの海』
 |-
 | Worthless || || 
 |-
-| Closer  || || 
+| Closer  || ふたりの距離 || 『ひとりっ子』
 |-
-| Reification Highway || || 
+| Reification Highway || チャルマーの岩 || 
 |-
-| The Walk  || || 
+| The Walk  || 森の奥 || 『TAP』
 |-
-| Transition Dreams  || || 
+| Transition Dreams  || 移相夢 || 『しあわせの理由』
 |-
 | Chaff  || || 
 |-
-| Our Lady of Chernobyl  || || 
+| Our Lady of Chernobyl  || チェルノブイリの聖母 || 『しあわせの理由』
 |-
-| Cocoon  || || 
+| Cocoon  || 繭 || 『祈りの海』
 |-
-| Mitochondrial Eve  || || 
+| Mitochondrial Eve  || ミトコンドリア・イヴ || 『祈りの海』
 |-
-| Seeing  || || 
+| Seeing  || 視覚 || 『TAP』
 |-
-| A Kidnapping  || || 
+| A Kidnapping  || 誘拐 || 『祈りの海』
 |-
-| Wang's Carpets  || || 
+| Wang's Carpets  || ワンの絨毯 || →『ディアスポラ』<br/>『プランク・ダイヴ』
 |-
-| Luminous  || || 
+| Luminous  || ルミナス || 『90年代SF傑作選・下』<br/>『ひとりっ子』
 |-
-| Mister Volition  || || 
+| Mister Volition  || 決断者 || 『ひとりっ子』
 |-
-| TAP  || || 
+| TAP  || TAP || 『TAP』
 |-
-| Silver Fire  || || 
+| Silver Fire  || 銀炎 || 『TAP』
 |-
-| Reasons to Be Cheerful  || || 
+| Reasons to Be Cheerful  || しあわせの理由 || 『20世紀SF 6 1990年代 遺伝子戦争』<br/>『しあわせの理由』
 |-
-| Yeyuka  || || 
+| Yeyuka  || イェユーカ || 『祈りの海』
 |-
-| The Planck Dive  || || 
+| The Planck Dive  || プランク・ダイヴ || 『プランク・ダイヴ』
 |-
-| Oceanic  || || 
+| Oceanic  || 祈りの海 || 『祈りの海』
 |-
-| Border Guards  || || 
+| Border Guards  || ボーダー・ガード || 『しあわせの理由』
 |-
-| Only Connect || || 
+| Only Connect || - || →『シルトの梯子』
 |-
-| Oracle  || || 
+| Oracle  || オラクル || 『ひとりっ子』
 |-
-| Singleton  || || 
+| Singleton  || ひとりっ子 || 『ひとりっ子』
 |-
 | Riding the Crocodile  || || 
 |-
-| Glory  || || 
+| Glory  || グローリー || 『プランク・ダイヴ』
 |-
-| Dark Integers  || || 
+| Dark Integers  || 暗黒整数 || 『プランク・ダイヴ』
 |-
-| Induction  || || 
+| Induction  || 伝播 || 『プランク・ダイヴ』
 |-
-| Steve Fever  || || 
+| Steve Fever  || スティーヴ・フィーヴァー || 『スティーヴ・フィーヴァー ポストヒューマンSF傑作選 S-Fマガジン創刊50周年記念アンソロジー』
 |-
-| Crystal Nights  || || 
+| Crystal Nights  || クリスタルの夜 || 『プランク・ダイヴ』
 |-
 | Lost Continent  || || 
 |-
@@ -201,13 +201,13 @@
 |-
 | In the Ruins || || 
 |-
-| Bit Players || || 
+| Bit Players || 端役 || 
 |-
 | Break My Fall || || 
 |-
 | Shadow Flock || || 
 |-
-| Seventh Sight || || 
+| Seventh Sight || 七色覚 || 
 |-
 | The Four Thousand, The Eight Hundred || || 
 |-
@@ -226,3 +226,4 @@
 ==References==
 * Greg Egan, [http://www.gregegan.net/BIBLIOGRAPHY/Bibliography.html Bibliography], gregegan.net.
 * Makoto Yamagishi, [http://www.webmysteries.jp/sf/yamagishi0603.html グレッグ・イーガン全小説], Tokyo Sogensha, March 2006.
+* [http://ameqlist.com/sfe/egan.htm グレッグ・イーガン], ameqlist 翻訳作品集成
