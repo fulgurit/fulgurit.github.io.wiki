@@ -73,7 +73,151 @@
 
 ===Stories===
 {|
-! colspan="2" | Title
+! Title
 ! colspan="2" | Japanese translation
+|-
+| Artifact || || 
+|-
+| The Way She Smiles, The Things She Says || || 
+|-
+| Tangled Up || || 
+|-
+| Mind Vampires || || 
+|-
+| Neighbourhood Watch  || || 
+|-
+| Scatter My Ashes  || || 
+|-
+| The Cutie  || || 
+|-
+| Beyond the Whistle Test  || || 
+|-
+| The Caress  || || 
+|-
+| Eugene  || || 
+|-
+| Learning to Be Me  || || 
+|-
+| The Safe-Deposit Box  || || 
+|-
+| The Extra  || || 
+|-
+| Axiomatic  || || 
+|-
+| The Moral Virologist  || || 
+|-
+| The Vat || || 
+|-
+| Blood Sisters  || || 
+|-
+| In Numbers || || 
+|-
+| The Moat  || || 
+|-
+| The Infinite Assassin  || || 
+|-
+| The Demon's Passage  || || 
+|-
+| Appropriate Love  || || 
+|-
+| Fidelity  || || 
+|-
+| Into Darkness  || || 
+|-
+| The Hundred Light-Year Diary  || || 
+|-
+| Before || || 
+|-
+| Dust  || || 
+|-
+| Unstable Orbits in the Space of Lies  || || 
+|-
+| Worthless || || 
+|-
+| Closer  || || 
+|-
+| Reification Highway || || 
+|-
+| The Walk  || || 
+|-
+| Transition Dreams  || || 
+|-
+| Chaff  || || 
+|-
+| Our Lady of Chernobyl  || || 
+|-
+| Cocoon  || || 
+|-
+| Mitochondrial Eve  || || 
+|-
+| Seeing  || || 
+|-
+| A Kidnapping  || || 
+|-
+| Wang's Carpets  || || 
+|-
+| Luminous  || || 
+|-
+| Mister Volition  || || 
+|-
+| TAP  || || 
+|-
+| Silver Fire  || || 
+|-
+| Reasons to Be Cheerful  || || 
+|-
+| Yeyuka  || || 
+|-
+| The Planck Dive  || || 
+|-
+| Oceanic  || || 
+|-
+| Border Guards  || || 
+|-
+| Only Connect || || 
+|-
+| Oracle  || || 
+|-
+| Singleton  || || 
+|-
+| Riding the Crocodile  || || 
+|-
+| Glory  || || 
+|-
+| Dark Integers  || || 
+|-
+| Induction  || || 
+|-
+| Steve Fever  || || 
+|-
+| Crystal Nights  || || 
+|-
+| Lost Continent  || || 
+|-
+| Hot Rock  || || 
+|-
+| Zero For Conduct || || 
+|-
+| In the Ruins || || 
+|-
+| Bit Players || || 
+|-
+| Break My Fall || || 
+|-
+| Shadow Flock || || 
+|-
+| Seventh Sight || || 
+|-
+| The Four Thousand, The Eight Hundred || || 
+|-
+| Uncanny Valley || || 
+|-
+| The Discrete Charm of the Turing Machine || || 
+|-
+| Phoresis || || 
+|-
+| The Nearest || || 
+|-
+| 3-adica || || 
 |-
 |}
