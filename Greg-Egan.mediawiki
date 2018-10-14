@@ -127,7 +127,7 @@
 |-
 | The Hundred Light-Year Diary  || 百光年ダイアリー || 『祈りの海』
 |-
-| Before || 対称 || 
+| Before || 対称（シンメトリー） || SFマガジン2012年4月号
 |-
 | Dust  || - || →『順列都市』
 |-
@@ -181,7 +181,7 @@
 |-
 | Singleton  || ひとりっ子 || 『ひとりっ子』
 |-
-| Riding the Crocodile  || || 
+| Riding the Crocodile  || 鰐乗り || SFマガジン2017年8月号、10月号
 |-
 | Glory  || グローリー || 『プランク・ダイヴ』
 |-
@@ -201,13 +201,13 @@
 |-
 | In the Ruins || || 
 |-
-| Bit Players || 端役 || 
+| Bit Players || 端役 || SFマガジン2014年7月号
 |-
 | Break My Fall || || 
 |-
 | Shadow Flock || || 
 |-
-| Seventh Sight || 七色覚 || 
+| Seventh Sight || 七色覚 || SFマガジン2016年4月号
 |-
 | The Four Thousand, The Eight Hundred || || 
 |-
