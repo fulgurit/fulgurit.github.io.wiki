@@ -1,6 +1,6 @@
-==Memorandum on Greg Egan works==
+=Memorandum on Greg Egan works=
 
-===Novels===
+==Novels==
 {|
 ! colspan="2" | Title
 ! colspan="2" | Japanese translation
@@ -71,7 +71,8 @@
 |
 |}
 
-===Stories===
+==Stories==
+
 {|
 ! Title
 ! colspan="2" | Japanese translation
@@ -221,3 +222,7 @@
 | 3-adica || || 
 |-
 |}
+
+==References==
+* Greg Egan, [http://www.gregegan.net/BIBLIOGRAPHY/Bibliography.html Bibliography], gregegan.net
+* Makoto Yamagishi, [http://www.webmysteries.jp/sf/yamagishi0603.html グレッグ・イーガン全小説], Tokyo Sogensha
