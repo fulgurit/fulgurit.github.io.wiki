@@ -229,4 +229,4 @@ Memorandum on Greg Egan works
 * Greg Egan, [http://www.gregegan.net/BIBLIOGRAPHY/Bibliography.html Bibliography], gregegan.net.
 * Makoto Yamagishi, [http://www.webmysteries.jp/sf/yamagishi0603.html グレッグ・イーガン全小説], Tokyo Sogensha, March 2006.
 * [http://ameqlist.com/sfe/egan.htm グレッグ・イーガン], ameqlist 翻訳作品集成
-* [https://ci.nii.ac.jp/author?q=%E3%82%A4%E3%83%BC%E3%82%AC%E3%83%B3+%E3%82%B0%E3%83%AC%E3%83%83%E3%82%B0 検索結果], CiNii
+* [https://ndlonline.ndl.go.jp/#!/search?searchCode=SIMPLE&lang=jp&keyword=%E3%82%B0%E3%83%AC%E3%83%83%E3%82%B0%E3%83%BB%E3%82%A4%E3%83%BC%E3%82%AC%E3%83%B3 検索結果], National Diet Library, Japan
