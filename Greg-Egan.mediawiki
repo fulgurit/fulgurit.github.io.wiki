@@ -79,13 +79,17 @@ Memorandum on Greg Egan works
 ! Title
 ! colspan="2" | Japanese translation
 |-
-| Artifact || || 
+| [[Artifact]] ||
+|| 
 |-
-| The Way She Smiles, The Things She Says || || 
+| [[The Way She Smiles, The Things She Says]] ||
+|| 
 |-
-| Tangled Up || || 
+| [[Tangled Up]] ||
+|| 
 |-
-| Mind Vampires || || 
+| [[Mind Vampires]] ||
+|| 
 |-
 | Neighbourhood Watch  || 自警団 || 『TAP』
 |-
@@ -109,11 +113,13 @@ Memorandum on Greg Egan works
 |-
 | The Moral Virologist  || 道徳的ウイルス学者 || 『しあわせの理由』
 |-
-| The Vat || || 
+| [[The Vat]] ||
+|| 
 |-
 | Blood Sisters  || 知をわけた姉妹 || 『ハッカー／13の事件』<br/>『しあわせの理由』
 |-
-| In Numbers || || 
+| [[In Numbers]] ||
+|| 
 |-
 | The Moat  || 要塞 || 『TAP』
 |-
@@ -135,7 +141,8 @@ Memorandum on Greg Egan works
 |-
 | Unstable Orbits in the Space of Lies  || 放浪者の軌道 || 『祈りの海』
 |-
-| Worthless || || 
+| [[Worthless]] ||
+|| 
 |-
 | Closer  || ふたりの距離 || 『ひとりっ子』
 |-
@@ -145,7 +152,8 @@ Memorandum on Greg Egan works
 |-
 | Transition Dreams  || 移相夢 || 『しあわせの理由』
 |-
-| Chaff  || || 
+| [[Chaff]]  || 
+|| 
 |-
 | Our Lady of Chernobyl  || チェルノブイリの聖母 || 『しあわせの理由』
 |-
@@ -195,33 +203,45 @@ Memorandum on Greg Egan works
 |-
 | Crystal Nights  || クリスタルの夜 || 『プランク・ダイヴ』
 |-
-| Lost Continent  || - || （2019? [https://twitter.com/ymgsm/status/938652074652209154]）
+| Lost Continent  || 
+|| （2019? [https://twitter.com/ymgsm/status/938652074652209154]）
 |-
-| Hot Rock  || || 
+| [[Hot Rock]] ||
+|| 
 |-
-| Zero For Conduct || || 
+| [[Zero For Conduct]] ||
+|| 
 |-
-| In the Ruins || || 
+| [[In the Ruins]] ||
+|| 
 |-
 | Bit Players || 端役 || SFマガジン2014年7月号
 |-
-| Break My Fall || || 
+| [[Break My Fall]] ||
+|| 
 |-
-| Shadow Flock || || 
+| [[Shadow Flock]] ||
+|| 
 |-
 | Seventh Sight || 七色覚 || SFマガジン2016年4月号
 |-
-| The Four Thousand, The Eight Hundred || || 
+| [[The Four Thousand, The Eight Hundred]] ||
+|| 
 |-
-| Uncanny Valley || || 
+| [[Uncanny Valley]] ||
+|| 
 |-
-| The Discrete Charm of the Turing Machine || || 
+| [[The Discrete Charm of the Turing Machine]] ||
+|| 
 |-
-| Phoresis || || 
+| [[Phoresis]] ||
+|| 
 |-
-| The Nearest || || 
+| [[The Nearest]] ||
+|| 
 |-
-| 3-adica || || 
+| [[3-adica]] ||
+|| 
 |-
 |}
 
