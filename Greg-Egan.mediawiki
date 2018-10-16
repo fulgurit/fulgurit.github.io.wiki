@@ -137,7 +137,8 @@ Memorandum on Greg Egan works
 |-
 | Before || 対称（シンメトリー） || 『ＳＦマガジン７００【海外篇】』
 |-
-| Dust  || - || →『順列都市』
+| Dust  ||
+|| →『順列都市』
 |-
 | Unstable Orbits in the Space of Lies  || 放浪者の軌道 || 『祈りの海』
 |-
@@ -185,7 +186,8 @@ Memorandum on Greg Egan works
 |-
 | Border Guards  || ボーダー・ガード || 『しあわせの理由』
 |-
-| Only Connect || - || →『シルトの梯子』
+| Only Connect ||
+|| →『シルトの梯子』
 |-
 | Oracle  || オラクル || 『ひとりっ子』
 |-
