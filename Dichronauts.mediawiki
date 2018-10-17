@@ -2,8 +2,8 @@
 
 ''Dichronauts''
 
-* Kobo (for UK), Kobo (for Australia), [and all other stores outside North America], Greg Egan, 2017.
-* Amazon Kindle (for UK), Amazon Kindle (for Australia), [and all other stores outside North America], Greg Egan, 2017.
+* Kobo (for UK), Kobo (for Australia), <nowiki>[and all other stores outside North America]</nowiki>, Greg Egan, 2017.
+* Amazon Kindle (for UK), Amazon Kindle (for Australia), <nowiki>[and all other stores outside North America]</nowiki>, Greg Egan, 2017.
 * Night Shade Books, New York, 2017.
 * Amazon Kindle (for USA), Night Shade Books, New York, 2017.
 
