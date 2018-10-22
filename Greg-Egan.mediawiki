@@ -76,172 +76,244 @@ Memorandum on Greg Egan's works
 ==Stories==
 
 {|
-! Title
+! colspan="2" | Title
 ! colspan="2" | Japanese translation
 |-
+| 1983
 | [[Artifact]] ||
 || 
 |-
+| 1985
 | [[The Way She Smiles, The Things She Says]] ||
 || 
 |-
+| 1985
 | [[Tangled Up]] ||
 || 
 |-
+| 1986
 | [[Mind Vampires]] ||
 || 
 |-
+| 1986
 | Neighbourhood Watch  || 自警団 || 『TAP』
 |-
+| 1988
 | Scatter My Ashes  || 散骨 || 『TAP』
 |-
+| 1989
 | The Cutie  || キューティ || 『祈りの海』
 |-
+| 1989
 | Beyond the Whistle Test  || 新・口笛テスト || 『TAP』
 |-
+| 1990
 | The Caress  || 愛撫 || 『しあわせの理由』
 |-
+| 1990
 | Eugene  || ユージーン || 『TAP』
 |-
+| 1990
 | Learning to Be Me  || ぼくになることを || 『祈りの海』
 |-
+| 1990
 | The Safe-Deposit Box  || 貸金庫 || 『祈りの海』
 |-
+| 1990
 | The Extra  || エキストラ || 『プランク・ダイヴ』
 |-
+| 1990
 | Axiomatic  || 行動原理 || 『ひとりっ子』
 |-
+| 1990
 | The Moral Virologist  || 道徳的ウイルス学者 || 『しあわせの理由』
 |-
+| 1990
 | [[The Vat]] ||
 || 
 |-
+| 1991
 | Blood Sisters  || 血をわけた姉妹 || 『ハッカー／13の事件』<br/>『しあわせの理由』
 |-
+| 1991
 | [[In Numbers]] ||
 || 
 |-
+| 1991
 | The Moat  || 要塞 || 『TAP』
 |-
+| 1991
 | The Infinite Assassin  || 無限の暗殺者 || 『祈りの海』
 |-
+| 1991
 | The Demon's Passage  || 悪魔の移住 || 『TAP』
 |-
+| 1991
 | Appropriate Love  || 適切な愛 || 『しあわせの理由』
 |-
+| 1991
 | Fidelity  || 真心 || 『ひとりっ子』
 |-
+| 1992
 | Into Darkness  || 闇の中へ || 『しあわせの理由』
 |-
+| 1992
 | The Hundred Light-Year Diary  || 百光年ダイアリー || 『祈りの海』
 |-
+| 1992
 | Before || 対称（シンメトリー） || 『ＳＦマガジン７００【海外篇】』
 |-
+| 1992
 | Dust  ||
 || →『順列都市』
 |-
+| 1992
 | Unstable Orbits in the Space of Lies  || 放浪者の軌道 || 『祈りの海』
 |-
+| 1992
 | [[Worthless]] ||
 || 
 |-
+| 1992
 | Closer  || ふたりの距離 || 『ひとりっ子』
 |-
+| 1992
 | Reification Highway || チャルマーの岩 || SFマガジン1993年9月号
 |-
+| 1992
 | The Walk  || 森の奥 || 『TAP』
 |-
+| 1993
 | Transition Dreams  || 移相夢 || 『しあわせの理由』
 |-
+| 1993
 | [[Chaff]]  || 
 || 
 |-
+| 1994
 | Our Lady of Chernobyl  || チェルノブイリの聖母 || 『しあわせの理由』
 |-
+| 1994
 | Cocoon  || 繭 || 『祈りの海』
 |-
+| 1995
 | Mitochondrial Eve  || ミトコンドリア・イヴ || 『祈りの海』
 |-
+| 1995
 | Seeing  || 視覚 || 『TAP』
 |-
+| 1995
 | A Kidnapping  || 誘拐 || 『祈りの海』
 |-
+| 1995
 | Wang's Carpets  || ワンの絨毯 || →『ディアスポラ』<br/>『プランク・ダイヴ』
 |-
+| 1995
 | Luminous  || ルミナス || 『90年代SF傑作選・下』<br/>『ひとりっ子』
 |-
+| 1995
 | Mister Volition  || 決断者 || 『ひとりっ子』
 |-
+| 1995
 | TAP  || TAP || 『TAP』
 |-
+| 1995
 | Silver Fire  || 銀炎 || 『TAP』
 |-
+| 1997
 | Reasons to Be Cheerful  || しあわせの理由 || 『20世紀SF 6 1990年代 遺伝子戦争』<br/>『しあわせの理由』
 |-
+| 1997
 | Yeyuka  || イェユーカ || 『祈りの海』
 |-
+| 1998
 | The Planck Dive  || プランク・ダイヴ || 『プランク・ダイヴ』
 |-
+| 1998
 | Oceanic  || 祈りの海 || 『祈りの海』
 |-
+| 1999
 | Border Guards  || ボーダー・ガード || 『しあわせの理由』
 |-
+| 2000
 | Only Connect ||
 || →『シルトの梯子』
 |-
+| 2000
 | Oracle  || オラクル || 『ひとりっ子』
 |-
+| 2002
 | Singleton  || ひとりっ子 || 『ひとりっ子』
 |-
+| 2005
 | Riding the Crocodile  || 鰐乗り || SFマガジン2017年8月号、10月号
 |-
+| 2007
 | Glory  || グローリー || 『プランク・ダイヴ』
 |-
+| 2007
 | Dark Integers  || 暗黒整数 || 『プランク・ダイヴ』
 |-
+| 2007
 | Induction  || 伝播 || 『プランク・ダイヴ』
 |-
+| 2007
 | Steve Fever  || スティーヴ・フィーヴァー || 『スティーヴ・フィーヴァー ポストヒューマンSF傑作選 S-Fマガジン創刊50周年記念アンソロジー』
 |-
+| 2008
 | Crystal Nights  || クリスタルの夜 || 『プランク・ダイヴ』
 |-
+| 2008
 | Lost Continent  || 
 || （2019? [https://twitter.com/ymgsm/status/938652074652209154]）
 |-
+| 2009
 | [[Hot Rock]] ||
 || 
 |-
+| 2013
 | [[Zero For Conduct]] ||
 || 
 |-
+| 2013
 | [[In the Ruins]] ||
 || 
 |-
+| 2014
 | Bit Players || 端役 || SFマガジン2014年7月号
 |-
+| 2014
 | [[Break My Fall]] ||
 || 
 |-
+| 2014
 | [[Shadow Flock]] ||
 || 
 |-
+| 2014
 | Seventh Sight || 七色覚 || SFマガジン2016年4月号
 |-
+| 2015
 | [[The Four Thousand, The Eight Hundred]] ||
 || 
 |-
+| 2017
 | [[Uncanny Valley]] ||
 || 
 |-
+| 2017
 | [[The Discrete Charm of the Turing Machine]] ||
 || 
 |-
+| 2018
 | [[Phoresis]] ||
 || 
 |-
+| 2018
 | [[The Nearest]] ||
 || 
 |-
+| 2018
 | [[3-adica]] ||
 || 
 |-
