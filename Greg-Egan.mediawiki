@@ -2,6 +2,105 @@ Memorandum on Greg Egan's works
 
 グレッグ・イーガン作品に関する覚え書き
 
+==Publication Chronology==
+
+{|
+| 1983
+| ''An Unusual Angle''
+|
+|-
+| 1992
+| ''Quarantine''
+|
+|-
+| 1994
+| ''Permutation City''
+|
+|-
+| 1995
+| ''Distress''<br/>
+''Axiomatic''<sup>*</sup><br/>
+''Our Lady of Chernobyl''<sup>*</sup>
+|
+|-
+| 1997
+| ''Diaspora''
+|
+|-
+| 1998
+| ''Luminous''<sup>*</sup>
+|
+|-
+| 1999
+| ''Teranesia''
+| 『宇宙消失』<br/>
+『順列都市』
+|-
+| 2000
+|
+| 『祈りの海』<sup>*</sup>
+|-
+| 2002
+| ''Schild's Ladder''
+|
+|-
+| 2003
+|
+| 『しあわせの理由』<sup>*</sup>
+|-
+| 2004
+|
+| 『万物理論』
+|-
+| 2005
+|
+| 『ディアスポラ』
+|-
+| 2006
+|
+| 『ひとりっ子』<sup>*</sup>
+|-
+| 2008
+| ''Incandescence''<br/>
+''Dark Integers and Other Stories''<sup>*</sup>
+| 『TAP』<sup>*</sup>
+|-
+| 2009
+| ''Oceanic''<sup>*</sup><br/>
+''Crystal Nights and Other Stories''<sup>*</sup>
+|
+|-
+| 2010
+| ''Zendegi''
+|
+|-
+| 2011
+| ''Orthogonal Book One: The Clockwork Rocket''
+| 『プランク・ダイヴ』<sup>*</sup>
+|-
+| 2012
+| ''Orthogonal Book Two: The Eternal Flame''
+|
+|-
+| 2013
+| ''Orthogonal Book Three: The Arrows of Time''
+| 『白熱光』
+|-
+| 2015
+|
+| 『ゼンデギ』<br/>
+『クロックワーク・ロケット』
+|-
+| 2016
+|
+| 『エターナル・フレイム』
+|-
+| 2017
+| ''Dichronauts''
+| 『アロウズ・オブ・タイム』<br/>
+『シルトの梯子』
+|}
+
 ==Novels==
 {|
 ! colspan="2" | Title
