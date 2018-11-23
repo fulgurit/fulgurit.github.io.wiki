@@ -1,0 +1,9 @@
+==書誌情報==
+
+"The Discrete Charm of the Turing Machine"
+
+* ''Asimov's Science Fiction'', November/December 2017.
+
+==外部リンク==
+
+* 山岸真(Ｐ.Ｎ), [https://twitter.com/ymgsm/status/966408119034064896 “The Discrete Charm of the Turing Machine”はＡＩによる失業問題が現実化している時代（つまり現在）の20分後というよりは20秒後の未来版の「PRESS ENTER■」、ただし基調トーンは逆。…], 2018年2月22日.
