@@ -186,6 +186,7 @@ Once you make a serious commitment to an issue like that the demands it makes on
 {|
 ! colspan="2" | Title
 ! colspan="2" | Japanese translation
+! Remark
 |-
 | 1983
 | [[Artifact]] ||
@@ -222,16 +223,16 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | Eugene  || ユージーン || 『TAP』
 |-
 | 1990
-| Learning to Be Me  || ぼくになることを || 『祈りの海』
+| Learning to Be Me  || ぼくになることを || 『祈りの海』 || 〈宝石〉（エンドーリ装置）
 |-
 | 1990
 | The Safe-Deposit Box  || 貸金庫 || 『祈りの海』
 |-
 | 1990
-| The Extra  || エキストラ || 『プランク・ダイヴ』
+| The Extra  || エキストラ || 『プランク・ダイヴ』 || 〈エキストラ〉
 |-
 | 1990
-| Axiomatic  || 行動原理 || 『ひとりっ子』
+| Axiomatic  || 行動原理 || 『ひとりっ子』 || 神経インプラント
 |-
 | 1990
 | The Moral Virologist  || 道徳的ウイルス学者 || 『しあわせの理由』
@@ -260,7 +261,7 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | Appropriate Love  || 適切な愛 || 『しあわせの理由』
 |-
 | 1991
-| Fidelity  || 真心 || 『ひとりっ子』
+| Fidelity  || 真心 || 『ひとりっ子』 || 神経インプラント
 |-
 | 1992
 | Into Darkness  || 闇の中へ || 『しあわせの理由』
@@ -283,16 +284,16 @@ Once you make a serious commitment to an issue like that the demands it makes on
 || 
 |-
 | 1992
-| Closer  || ふたりの距離 || 『ひとりっ子』
+| Closer  || ふたりの距離 || 『ひとりっ子』 || 〈宝石〉（エンドーリ装置）、〈エキストラ〉
 |-
 | 1992
 | Reification Highway || チャルマーの岩 || SFマガジン1993年9月号
 |-
 | 1992
-| The Walk  || 森の奥 || 『TAP』
+| The Walk  || 森の奥 || 『TAP』 || 神経インプラント
 |-
 | 1993
-| Transition Dreams  || 移相夢 || 『しあわせの理由』
+| Transition Dreams  || 移相夢 || 『しあわせの理由』 || 〈グレイズナー・ロボット〉
 |-
 | 1993
 | [[Chaff]]  || 
@@ -317,13 +318,13 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | Wang's Carpets  || ワンの絨毯 || →『ディアスポラ』<br/>『プランク・ダイヴ』
 |-
 | 1995
-| Luminous  || ルミナス || 『90年代SF傑作選・下』<br/>『ひとりっ子』
+| Luminous  || ルミナス || 『90年代SF傑作選・下』<br/>『ひとりっ子』 || ルミナス
 |-
 | 1995
 | Mister Volition  || 決断者 || 『ひとりっ子』
 |-
 | 1995
-| TAP  || TAP || 『TAP』
+| TAP  || TAP || 『TAP』 || インプラント
 |-
 | 1995
 | Silver Fire  || 銀炎 || 『TAP』
@@ -341,26 +342,26 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | Oceanic  || 祈りの海 || 『祈りの海』
 |-
 | 1999
-| Border Guards  || ボーダー・ガード || 『しあわせの理由』
+| Border Guards  || ボーダー・ガード || 『しあわせの理由』 || 〈宝石〉（エンドーリ装置）
 |-
 | 2000
 | Only Connect ||
 || →『シルトの梯子』
 |-
 | 2000
-| Oracle  || オラクル || 『ひとりっ子』
+| Oracle  || オラクル || 『ひとりっ子』 || ヘレン
 |-
 | 2002
-| Singleton  || ひとりっ子 || 『ひとりっ子』
+| Singleton  || ひとりっ子 || 『ひとりっ子』 || ヘレン
 |-
 | 2005
-| Riding the Crocodile  || 鰐乗り || 『ビット・プレイヤー』
+| Riding the Crocodile  || 鰐乗り || 『ビット・プレイヤー』 || 融合世界
 |-
 | 2007
-| Glory  || グローリー || 『プランク・ダイヴ』
+| Glory  || グローリー || 『プランク・ダイヴ』 || 融合世界
 |-
 | 2007
-| Dark Integers  || 暗黒整数 || 『プランク・ダイヴ』
+| Dark Integers  || 暗黒整数 || 『プランク・ダイヴ』 || ルミナス
 |-
 | 2007
 | Induction  || 伝播 || 『プランク・ダイヴ』
@@ -375,7 +376,7 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | Lost Continent  || 失われた大陸 || 『ビット・プレイヤー』
 |-
 | 2009
-| [[Hot Rock]] || 孤児惑星 || 『ビット・プレイヤー』
+| [[Hot Rock]] || 孤児惑星 || 『ビット・プレイヤー』 || 融合世界
 |-
 | 2013
 | [[Zero For Conduct]] ||
@@ -386,7 +387,7 @@ Once you make a serious commitment to an issue like that the demands it makes on
 || 
 |-
 | 2014
-| Bit Players || ビット・プレイヤー<br/>（「端役」改題） || 『ビット・プレイヤー』
+| Bit Players || ビット・プレイヤー<br/>（「端役」改題） || 『ビット・プレイヤー』 || サグレダ
 |-
 | 2014
 | [[Break My Fall]] ||
@@ -419,12 +420,16 @@ Once you make a serious commitment to an issue like that the demands it makes on
 || 
 |-
 | 2018
-| [[3-adica]] ||
-|| 
+| [[3-adica]]
+|
+|
+| サグレダ
 |-
 | 2019
-| [[Instantiation]] ||
-||
+| [[Instantiation]]
+|
+|
+| サグレダ
 |-
 | 2019
 | [[Perihelion Summer]] ||
