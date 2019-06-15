@@ -183,6 +183,8 @@ Once you make a serious commitment to an issue like that the demands it makes on
 
 ==Stories==
 
+*は ''The Best of Greg Egan'' (2019) に収録
+
 {|
 ! colspan="2" | Title
 ! colspan="2" | Japanese translation
@@ -223,7 +225,7 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | Eugene  || ユージーン || 『TAP』
 |-
 | 1990
-| Learning to Be Me  || ぼくになることを || 『祈りの海』 || 〈宝石〉（エンドーリ装置）
+| Learning to Be Me<sup>*</sup>  || ぼくになることを || 『祈りの海』 || 〈宝石〉（エンドーリ装置）
 |-
 | 1990
 | The Safe-Deposit Box  || 貸金庫 || 『祈りの海』
@@ -232,7 +234,7 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | The Extra  || エキストラ || 『プランク・ダイヴ』 || 〈エキストラ〉
 |-
 | 1990
-| Axiomatic  || 行動原理 || 『ひとりっ子』 || 神経インプラント
+| Axiomatic<sup>*</sup>  || 行動原理 || 『ひとりっ子』 || 神経インプラント
 |-
 | 1990
 | The Moral Virologist  || 道徳的ウイルス学者 || 『しあわせの理由』
@@ -258,13 +260,13 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | The Demon's Passage  || 悪魔の移住 || 『TAP』
 |-
 | 1991
-| Appropriate Love  || 適切な愛 || 『しあわせの理由』
+| Appropriate Love<sup>*</sup>  || 適切な愛 || 『しあわせの理由』
 |-
 | 1991
 | Fidelity  || 真心 || 『ひとりっ子』 || 神経インプラント
 |-
 | 1992
-| Into Darkness  || 闇の中へ || 『しあわせの理由』
+| Into Darkness<sup>*</sup>  || 闇の中へ || 『しあわせの理由』
 |-
 | 1992
 | The Hundred Light-Year Diary  || 百光年ダイアリー || 『祈りの海』
@@ -277,14 +279,14 @@ Once you make a serious commitment to an issue like that the demands it makes on
 || →『順列都市』
 |-
 | 1992
-| Unstable Orbits in the Space of Lies  || 放浪者の軌道 || 『祈りの海』
+| Unstable Orbits in the Space of Lies<sup>*</sup>  || 放浪者の軌道 || 『祈りの海』
 |-
 | 1992
 | [[Worthless]] ||
 || 
 |-
 | 1992
-| Closer  || ふたりの距離 || 『ひとりっ子』 || 〈宝石〉（エンドーリ装置）、〈エキストラ〉
+| Closer<sup>*</sup>  || ふたりの距離 || 『ひとりっ子』 || 〈宝石〉（エンドーリ装置）、〈エキストラ〉
 |-
 | 1992
 | Reification Highway || チャルマーの岩 || SFマガジン1993年9月号
@@ -296,7 +298,7 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | Transition Dreams  || 移相夢 || 『しあわせの理由』 || 〈グレイズナー・ロボット〉
 |-
 | 1993
-| [[Chaff]]  || 
+| [[Chaff<sup>*</sup>]]  || 
 || 
 |-
 | 1994
@@ -318,7 +320,7 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | Wang's Carpets  || ワンの絨毯 || →『ディアスポラ』<br/>『プランク・ダイヴ』
 |-
 | 1995
-| Luminous  || ルミナス || 『90年代SF傑作選・下』<br/>『ひとりっ子』 || ルミナス
+| Luminous<sup>*</sup>  || ルミナス || 『90年代SF傑作選・下』<br/>『ひとりっ子』 || ルミナス
 |-
 | 1995
 | Mister Volition  || 決断者 || 『ひとりっ子』
@@ -327,10 +329,10 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | TAP  || TAP || 『TAP』 || インプラント
 |-
 | 1995
-| Silver Fire  || 銀炎 || 『TAP』
+| Silver Fire<sup>*</sup>  || 銀炎 || 『TAP』
 |-
 | 1997
-| Reasons to Be Cheerful  || しあわせの理由 || 『20世紀SF 6 1990年代 遺伝子戦争』<br/>『しあわせの理由』
+| Reasons to Be Cheerful<sup>*</sup>  || しあわせの理由 || 『20世紀SF 6 1990年代 遺伝子戦争』<br/>『しあわせの理由』
 |-
 | 1997
 | Yeyuka  || イェユーカ || 『祈りの海』
@@ -339,7 +341,7 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | The Planck Dive  || プランク・ダイヴ || 『プランク・ダイヴ』
 |-
 | 1998
-| Oceanic  || 祈りの海 || 『祈りの海』
+| Oceanic<sup>*</sup>  || 祈りの海 || 『祈りの海』
 |-
 | 1999
 | Border Guards  || ボーダー・ガード || 『しあわせの理由』 || 〈宝石〉（エンドーリ装置）
@@ -349,10 +351,10 @@ Once you make a serious commitment to an issue like that the demands it makes on
 || →『シルトの梯子』
 |-
 | 2000
-| Oracle  || オラクル || 『ひとりっ子』 || ヘレン
+| Oracle<sup>*</sup>  || オラクル || 『ひとりっ子』 || ヘレン
 |-
 | 2002
-| Singleton  || ひとりっ子 || 『ひとりっ子』 || ヘレン
+| Singleton<sup>*</sup>  || ひとりっ子 || 『ひとりっ子』 || ヘレン
 |-
 | 2005
 | Riding the Crocodile  || 鰐乗り || 『ビット・プレイヤー』 || 融合世界
@@ -361,7 +363,7 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | Glory  || グローリー || 『プランク・ダイヴ』 || 融合世界
 |-
 | 2007
-| Dark Integers  || 暗黒整数 || 『プランク・ダイヴ』 || ルミナス
+| Dark Integers<sup>*</sup>  || 暗黒整数 || 『プランク・ダイヴ』 || ルミナス
 |-
 | 2007
 | Induction  || 伝播 || 『プランク・ダイヴ』
@@ -370,7 +372,7 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | Steve Fever  || スティーヴ・フィーヴァー || 『スティーヴ・フィーヴァー ポストヒューマンSF傑作選 S-Fマガジン創刊50周年記念アンソロジー』
 |-
 | 2008
-| Crystal Nights  || クリスタルの夜 || 『プランク・ダイヴ』
+| Crystal Nights<sup>*</sup>  || クリスタルの夜 || 『プランク・ダイヴ』
 |-
 | 2008
 | Lost Continent  || 失われた大陸 || 『ビット・プレイヤー』
@@ -379,7 +381,7 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | [[Hot Rock]] || 孤児惑星 || 『ビット・プレイヤー』 || 融合世界
 |-
 | 2013
-| [[Zero For Conduct]] ||
+| [[Zero For Conduct]]<sup>*</sup> ||
 || 
 |-
 | 2013
@@ -387,7 +389,7 @@ Once you make a serious commitment to an issue like that the demands it makes on
 || 
 |-
 | 2014
-| Bit Players || ビット・プレイヤー<br/>（「端役」改題） || 『ビット・プレイヤー』 || サグレダ
+| Bit Players<sup>*</sup> || ビット・プレイヤー<br/>（「端役」改題） || 『ビット・プレイヤー』 || サグレダ
 |-
 | 2014
 | [[Break My Fall]] ||
@@ -405,7 +407,7 @@ Once you make a serious commitment to an issue like that the demands it makes on
 || 
 |-
 | 2017
-| [[Uncanny Valley]] || 不気味の谷 || 『ビット・プレイヤー』
+| [[Uncanny Valley]]<sup>*</sup> || 不気味の谷 || 『ビット・プレイヤー』
 |-
 | 2017
 | [[The Discrete Charm of the Turing Machine]] ||
@@ -420,13 +422,13 @@ Once you make a serious commitment to an issue like that the demands it makes on
 || 
 |-
 | 2018
-| [[3-adica]]
+| [[3-adica]]<sup>*</sup>
 |
 |
 | サグレダ
 |-
 | 2019
-| [[Instantiation]]
+| [[Instantiation]]<sup>*</sup>
 |
 |
 | サグレダ
