@@ -191,44 +191,52 @@ Once you make a serious commitment to an issue like that the demands it makes on
 ! Remark
 |-
 | 1983
-| [[Artifact]] ||
-|| 
+| [[Artifact]]
+|
+|
+| 
 |-
 | 1985
-| [[The Way She Smiles, The Things She Says]] ||
-|| 
+| [[The Way She Smiles, The Things She Says]]
+|
+|
+|
 |-
 | 1985
-| [[Tangled Up]] ||
-|| 
+| [[Tangled Up]]
+|
+|
+|
 |-
 | 1986
-| [[Mind Vampires]] ||
-|| 
+| [[Mind Vampires]]
+|
+|
+|
 |-
 | 1986
-| Neighbourhood Watch  || 自警団 || 『TAP』
+| Neighbourhood Watch  || 自警団 || 『TAP』 ||
 |-
 | 1988
-| Scatter My Ashes  || 散骨 || 『TAP』
+| Scatter My Ashes  || 散骨 || 『TAP』 ||
 |-
 | 1989
-| The Cutie  || キューティ || 『祈りの海』
+| The Cutie  || キューティ || 『祈りの海』 ||
 |-
 | 1989
-| Beyond the Whistle Test  || 新・口笛テスト || 『TAP』
+| Beyond the Whistle Test  || 新・口笛テスト || 『TAP』 ||
 |-
 | 1990
-| The Caress  || 愛撫 || 『しあわせの理由』
+| The Caress  || 愛撫 || 『しあわせの理由』 ||
 |-
 | 1990
-| Eugene  || ユージーン || 『TAP』
+| Eugene  || ユージーン || 『TAP』 ||
 |-
 | 1990
 | Learning to Be Me<sup>†</sup>  || ぼくになることを || 『祈りの海』 || 〈宝石〉（エンドーリ装置）
 |-
 | 1990
-| The Safe-Deposit Box  || 貸金庫 || 『祈りの海』
+| The Safe-Deposit Box  || 貸金庫 || 『祈りの海』 ||
 |-
 | 1990
 | The Extra  || エキストラ || 『プランク・ダイヴ』 || 〈エキストラ〉
@@ -237,59 +245,66 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | Axiomatic<sup>†</sup>  || 行動原理 || 『ひとりっ子』 || 神経インプラント
 |-
 | 1990
-| The Moral Virologist  || 道徳的ウイルス学者 || 『しあわせの理由』
+| The Moral Virologist  || 道徳的ウイルス学者 || 『しあわせの理由』 ||
 |-
 | 1990
-| [[The Vat]] ||
-|| 
+| [[The Vat]]
+|
+|
+|
 |-
 | 1991
-| Blood Sisters  || 血をわけた姉妹 || 『ハッカー／13の事件』<br/>『しあわせの理由』
+| Blood Sisters  || 血をわけた姉妹 || 『ハッカー／13の事件』<br/>『しあわせの理由』 ||
 |-
 | 1991
-| [[In Numbers]] ||
-|| 
+| [[In Numbers]]
+|
+|
+|
 |-
 | 1991
-| The Moat  || 要塞 || 『TAP』
+| The Moat  || 要塞 || 『TAP』 ||
 |-
 | 1991
-| The Infinite Assassin  || 無限の暗殺者 || 『祈りの海』
+| The Infinite Assassin  || 無限の暗殺者 || 『祈りの海』 ||
 |-
 | 1991
-| The Demon's Passage  || 悪魔の移住 || 『TAP』
+| The Demon's Passage  || 悪魔の移住 || 『TAP』 ||
 |-
 | 1991
-| Appropriate Love<sup>†</sup>  || 適切な愛 || 『しあわせの理由』
+| Appropriate Love<sup>†</sup>  || 適切な愛 || 『しあわせの理由』 ||
 |-
 | 1991
 | Fidelity  || 真心 || 『ひとりっ子』 || 神経インプラント
 |-
 | 1992
-| Into Darkness<sup>†</sup>  || 闇の中へ || 『しあわせの理由』
+| Into Darkness<sup>†</sup>  || 闇の中へ || 『しあわせの理由』 ||
 |-
 | 1992
-| The Hundred Light-Year Diary  || 百光年ダイアリー || 『祈りの海』
+| The Hundred Light-Year Diary  || 百光年ダイアリー || 『祈りの海』 ||
 |-
 | 1992
-| Before || 対称（シンメトリー） || 『ＳＦマガジン７００【海外篇】』
+| Before || 対称（シンメトリー） || 『ＳＦマガジン７００【海外篇】』 ||
 |-
 | 1992
 | Dust  ||
 || →『順列都市』
+|
 |-
 | 1992
-| Unstable Orbits in the Space of Lies<sup>†</sup>  || 放浪者の軌道 || 『祈りの海』
+| Unstable Orbits in the Space of Lies<sup>†</sup>  || 放浪者の軌道 || 『祈りの海』 ||
 |-
 | 1992
-| [[Worthless]] ||
-|| 
+| [[Worthless]]
+|
+|
+|
 |-
 | 1992
 | Closer<sup>†</sup>  || ふたりの距離 || 『ひとりっ子』 || 〈宝石〉（エンドーリ装置）、〈エキストラ〉
 |-
 | 1992
-| Reification Highway || チャルマーの岩 || SFマガジン1993年9月号
+| Reification Highway || チャルマーの岩 || SFマガジン1993年9月号 ||
 |-
 | 1992
 | The Walk  || 森の奥 || 『TAP』 || 神経インプラント
@@ -300,48 +315,49 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | 1993
 | [[Chaff]]<sup>†</sup>  || 
 || 
+||
 |-
 | 1994
-| Our Lady of Chernobyl  || チェルノブイリの聖母 || 『しあわせの理由』
+| Our Lady of Chernobyl  || チェルノブイリの聖母 || 『しあわせの理由』 ||
 |-
 | 1994
-| Cocoon  || 繭 || 『祈りの海』
+| Cocoon  || 繭 || 『祈りの海』 ||
 |-
 | 1995
-| Mitochondrial Eve  || ミトコンドリア・イヴ || 『祈りの海』
+| Mitochondrial Eve  || ミトコンドリア・イヴ || 『祈りの海』 ||
 |-
 | 1995
-| Seeing  || 視覚 || 『TAP』
+| Seeing  || 視覚 || 『TAP』 ||
 |-
 | 1995
-| A Kidnapping  || 誘拐 || 『祈りの海』
+| A Kidnapping  || 誘拐 || 『祈りの海』 ||
 |-
 | 1995
-| Wang's Carpets  || ワンの絨毯 || →『ディアスポラ』<br/>『プランク・ダイヴ』
+| Wang's Carpets  || ワンの絨毯 || →『ディアスポラ』<br/>『プランク・ダイヴ』 ||
 |-
 | 1995
 | Luminous<sup>†</sup>  || ルミナス || 『90年代SF傑作選・下』<br/>『ひとりっ子』 || ブルーノ
 |-
 | 1995
-| Mister Volition  || 決断者 || 『ひとりっ子』
+| Mister Volition  || 決断者 || 『ひとりっ子』 ||
 |-
 | 1995
 | TAP  || TAP || 『TAP』 || インプラント
 |-
 | 1995
-| Silver Fire<sup>†</sup>  || 銀炎 || 『TAP』
+| Silver Fire<sup>†</sup>  || 銀炎 || 『TAP』 ||
 |-
 | 1997
-| Reasons to Be Cheerful<sup>†</sup>  || しあわせの理由 || 『20世紀SF 6 1990年代 遺伝子戦争』<br/>『しあわせの理由』
+| Reasons to Be Cheerful<sup>†</sup>  || しあわせの理由 || 『20世紀SF 6 1990年代 遺伝子戦争』<br/>『しあわせの理由』 ||
 |-
 | 1997
-| Yeyuka  || イェユーカ || 『祈りの海』
+| Yeyuka  || イェユーカ || 『祈りの海』 ||
 |-
 | 1998
-| The Planck Dive  || プランク・ダイヴ || 『プランク・ダイヴ』
+| The Planck Dive  || プランク・ダイヴ || 『プランク・ダイヴ』 ||
 |-
 | 1998
-| Oceanic<sup>†</sup>  || 祈りの海 || 『祈りの海』
+| Oceanic<sup>†</sup>  || 祈りの海 || 『祈りの海』 ||
 |-
 | 1999
 | Border Guards  || ボーダー・ガード || 『しあわせの理由』 || 〈宝石〉（エンドーリ装置）
@@ -349,6 +365,7 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | 2000
 | Only Connect ||
 || →『シルトの梯子』
+|
 |-
 | 2000
 | Oracle<sup>†</sup>  || オラクル || 『ひとりっ子』 || ヘレン
@@ -366,60 +383,76 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | Dark Integers<sup>†</sup>  || 暗黒整数 || 『プランク・ダイヴ』 || ブルーノ
 |-
 | 2007
-| Induction  || 伝播 || 『プランク・ダイヴ』
+| Induction  || 伝播 || 『プランク・ダイヴ』 ||
 |-
 | 2007
-| Steve Fever  || スティーヴ・フィーヴァー || 『スティーヴ・フィーヴァー ポストヒューマンSF傑作選 S-Fマガジン創刊50周年記念アンソロジー』
+| Steve Fever  || スティーヴ・フィーヴァー || 『スティーヴ・フィーヴァー ポストヒューマンSF傑作選 S-Fマガジン創刊50周年記念アンソロジー』 ||
 |-
 | 2008
-| Crystal Nights<sup>†</sup>  || クリスタルの夜 || 『プランク・ダイヴ』
+| Crystal Nights<sup>†</sup>  || クリスタルの夜 || 『プランク・ダイヴ』 ||
 |-
 | 2008
-| Lost Continent  || 失われた大陸 || 『ビット・プレイヤー』
+| Lost Continent  || 失われた大陸 || 『ビット・プレイヤー』 ||
 |-
 | 2009
 | [[Hot Rock]] || 孤児惑星 || 『ビット・プレイヤー』 || 融合世界
 |-
 | 2013
-| [[Zero For Conduct]]<sup>†</sup> ||
-|| 
+| [[Zero For Conduct]]<sup>†</sup>
+|
+|
+|
 |-
 | 2013
-| [[In the Ruins]] ||
-|| 
+| [[In the Ruins]]
+|
+|
+|
 |-
 | 2014
 | Bit Players<sup>†</sup> || ビット・プレイヤー<br/>（「端役」改題） || 『ビット・プレイヤー』 || サグレダ
 |-
 | 2014
-| [[Break My Fall]] ||
-|| 
+| [[Break My Fall]]
+|
+|
+|
 |-
 | 2014
-| [[Shadow Flock]] ||
-|| 
+| [[Shadow Flock]]
+|
+|
+|
 |-
 | 2014
-| Seventh Sight || 七色覚 || 『ビット・プレイヤー』
+| Seventh Sight || 七色覚 || 『ビット・プレイヤー』 ||
 |-
 | 2015
-| [[The Four Thousand, The Eight Hundred]] ||
-|| 
+| [[The Four Thousand, The Eight Hundred]]
+|
+|
+|
 |-
 | 2017
-| [[Uncanny Valley]]<sup>†</sup> || 不気味の谷 || 『ビット・プレイヤー』
+| [[Uncanny Valley]]<sup>†</sup> || 不気味の谷 || 『ビット・プレイヤー』 ||
 |-
 | 2017
-| [[The Discrete Charm of the Turing Machine]] ||
-|| 
+| [[The Discrete Charm of the Turing Machine]]
+|
+|
+|
 |-
 | 2018
-| [[Phoresis]] ||
-|| 
+| [[Phoresis]]
+|
+|
+| 
 |-
 | 2018
-| [[The Nearest]] ||
-|| 
+| [[The Nearest]] 
+|
+|
+| 
 |-
 | 2018
 | [[3-adica]]<sup>†</sup>
@@ -434,7 +467,16 @@ Once you make a serious commitment to an issue like that the demands it makes on
 | サグレダ
 |-
 | 2019
-| [[Perihelion Summer]] ||
+| [[Perihelion Summer]]
+|
+|
+|
+|-
+| 2019
+| [[The Slipway]]
+|
+|
+|
 |-
 |}
 
