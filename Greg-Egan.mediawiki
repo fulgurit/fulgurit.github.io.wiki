@@ -368,10 +368,10 @@ Once you make a serious commitment to an issue like that the demands it makes on
 |
 |-
 | 2000
-| Oracle<sup>†</sup>  || オラクル || 『ひとりっ子』 || ヘレン
+| Oracle<sup>†</sup>  || オラクル || 『ひとりっ子』 || ヘレン、（〈クァスプ〉）
 |-
 | 2002
-| Singleton<sup>†</sup>  || ひとりっ子 || 『ひとりっ子』 || ヘレン
+| Singleton<sup>†</sup>  || ひとりっ子 || 『ひとりっ子』 || ヘレン、〈クァスプ〉
 |-
 | 2005
 | Riding the Crocodile  || 鰐乗り || 『ビット・プレイヤー』 || 融合世界
