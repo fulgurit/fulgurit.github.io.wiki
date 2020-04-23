@@ -1,8 +1,10 @@
 ==書誌情報==
 
 "This is Not the Way Home"
-
 * Jonathan Strahan (ed.), ''Mission Critical'', Solaris, 2019.
+
+「故郷へのまわり道」
+* S-Fマガジン、2020年2月号
 
 ==外部リンク==
 
